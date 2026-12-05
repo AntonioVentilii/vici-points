@@ -94,7 +94,7 @@ pub(crate) fn validate_reserve_config(config: &ReserveConfig) -> Result<(), Mint
 }
 
 // ---------------------------------------------------------------------------
-// Rebalance computation (pure – no IO)
+// Rebalance computation (pure, no IO)
 // ---------------------------------------------------------------------------
 
 /// Computes how many tokens should be minted to a reserve.
